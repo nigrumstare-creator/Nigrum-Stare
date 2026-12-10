@@ -5,8 +5,8 @@ html{scroll-behavior:smooth}
 body{margin:0;background:#fff}
 .page-stack{width:100%;overflow:clip}
 .panel{height:100vh;height:100svh;min-height:620px;position:sticky;top:0;overflow:hidden}
-.panel-white{z-index:1;background:#fff;display:flex;align-items:center;justify-content:center}
-.panel-green{z-index:2;background:#ffffff;color:#171717;padding:clamp(24px,5vw,68px);display:flex;flex-direction:column}
+.panel-white{z-index:1;background:#e6e6e6;display:flex;align-items:center;justify-content:center}
+.panel-green{z-index:2;background:#e6e6e6;color:#171717;padding:clamp(24px,5vw,68px);display:flex;flex-direction:column}
 .panel-black{z-index:3;background:#080808;color:#f5f3ed;padding:clamp(24px,5vw,68px);display:flex;flex-direction:column}
 .panel-brand{position:absolute;top:clamp(20px,4vh,42px);left:clamp(22px,5vw,70px);z-index:2}
 .panel-brand img{display:block;width:auto;height:clamp(34px,4vw,52px);max-width:190px;object-fit:contain}
