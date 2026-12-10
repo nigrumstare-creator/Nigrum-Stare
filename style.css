@@ -11,7 +11,6 @@ body{margin:0;background:#fff}
 .hero-nav-right{justify-content:flex-end}
 .hero-nav a{color:#fff;text-decoration:none;font-size:clamp(11px,.0vw + 14px,16px);white-space:nowrap}
 .hero-logo img{display:block;width:clamp(90px,10vw,140px);height:44px;object-fit:contain}
-.hero-wordmark{position:absolute;z-index:1;top:51%;left:50%;transform:translate(-50%,-50%);width:100%;text-align:center;color:#fff;font-size:clamp(60px,12vw,190px);font-weight:700;letter-spacing:-.065em;white-space:nowrap;line-height:1}
 
 .panel-ash#collection{z-index:2;background:#bdbdbd;color:#171717;padding:clamp(24px,5vw,68px);display:flex;flex-direction:column}
 .panel-black{z-index:3;background:#080808;color:#f5f3ed;padding:clamp(24px,5vw,68px);display:flex;flex-direction:column}
@@ -54,7 +53,6 @@ h1 em{font-family:"Playfair Display",Georgia,serif;font-weight:500}
  .hero-nav-right a{font-size:10px}
  .hero-logo{grid-column:2;grid-row:1}
  .hero-logo img{width:72px;height:34px}
- .hero-wordmark{font-size:clamp(42px,12vw,82px)}
  .opening-image{width:100vw;height:76%;margin-top:5vh}
  .panel-hero .glass-shop{bottom:34px;font-size:13px;padding:12px 24px}
 
