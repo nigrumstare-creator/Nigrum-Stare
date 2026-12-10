@@ -66,3 +66,56 @@ h1 em{font-family:"Playfair Display",Georgia,serif;font-weight:500}
  .info-grid p{font-size:10px}
  h1{font-size:clamp(46px,13vw,72px)}
 }
+
+/* Mobile hero refinement */
+.opening-image{isolation:isolate}
+.opening-image::before,
+.opening-image::after{
+  content:"";
+  position:absolute;
+  z-index:3;
+  top:39%;
+  height:13%;
+  background:#050505;
+  pointer-events:none;
+}
+.opening-image::before{left:0;width:27%}
+.opening-image::after{right:0;width:25%}
+
+@media(max-width:700px){
+  .panel-hero{min-height:680px}
+  .hero-nav{
+    grid-template-columns:minmax(0,1fr) auto;
+    padding:22px 20px;
+    align-items:center;
+  }
+  .hero-logo{grid-column:1;grid-row:1;justify-self:start}
+  .hero-logo img{width:104px;height:40px}
+  .hero-nav-left{display:none}
+  .hero-nav-right{
+    grid-column:2;
+    grid-row:1;
+    justify-content:flex-end;
+    gap:18px;
+  }
+  .hero-nav-right a{font-size:12px;letter-spacing:.02em}
+  .opening-image{
+    width:100vw;
+    height:72%;
+    margin-top:2vh;
+  }
+  .opening-image::before,
+  .opening-image::after{
+    top:45%;
+    height:5%;
+  }
+  .opening-image::before{left:0;width:25%}
+  .opening-image::after{right:0;width:22%}
+  .panel-hero .glass-shop{
+    bottom:38px;
+    padding:13px 32px;
+    font-size:13px;
+    letter-spacing:.32em;
+  }
+}
+
