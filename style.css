@@ -5,13 +5,23 @@ html{scroll-behavior:smooth}
 body{margin:0;background:#fff}
 .page-stack{width:100%;overflow:clip}
 .panel{height:100vh;height:100svh;min-height:620px;position:sticky;top:0;overflow:hidden}
-.panel-ash{z-index:1;background:#bdbdbd;display:flex;align-items:center;justify-content:center}
+.panel-hero{z-index:1;background:#050505;color:#fff;display:flex;align-items:center;justify-content:center}
+.hero-nav{position:absolute;z-index:5;top:0;left:0;width:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:clamp(22px,3vw,48px) clamp(24px,6.5vw,105px)}
+.hero-nav-left,.hero-nav-right{display:flex;align-items:center;gap:clamp(18px,2.8vw,44px)}
+.hero-nav-right{justify-content:flex-end}
+.hero-nav a{color:#fff;text-decoration:none;font-size:clamp(11px,.0vw + 14px,16px);white-space:nowrap}
+.hero-logo img{display:block;width:clamp(90px,10vw,140px);height:44px;object-fit:contain}
+.hero-wordmark{position:absolute;z-index:1;top:51%;left:50%;transform:translate(-50%,-50%);width:100%;text-align:center;color:#fff;font-size:clamp(60px,12vw,190px);font-weight:700;letter-spacing:-.065em;white-space:nowrap;line-height:1}
+
 .panel-ash#collection{z-index:2;background:#bdbdbd;color:#171717;padding:clamp(24px,5vw,68px);display:flex;flex-direction:column}
 .panel-black{z-index:3;background:#080808;color:#f5f3ed;padding:clamp(24px,5vw,68px);display:flex;flex-direction:column}
 .panel-brand{position:absolute;top:clamp(20px,4vh,42px);left:clamp(22px,5vw,70px);z-index:2}
 .panel-brand img{display:block;width:auto;height:clamp(34px,4vw,52px);max-width:190px;object-fit:contain}
-.opening-image{height:76%;width:min(58vw,620px);display:flex;align-items:center;justify-content:center}
+.opening-image{position:relative;z-index:2;height:88%;width:min(88vw,1120px);display:flex;align-items:center;justify-content:center;margin-top:7vh}
+
 .opening-image img{width:100%;height:100%;object-fit:contain;object-position:center}
+.panel-hero .glass-shop{z-index:4;bottom:clamp(34px,8vh,78px);background:rgba(5,5,5,.18);border-color:rgba(255,255,255,.7);color:#fff;font-family:inherit;font-size:clamp(14px,1.5vw,22px);font-weight:400;letter-spacing:.35em;padding:15px 27px}
+
 .glass-shop{position:absolute;left:50%;bottom:clamp(34px,7vh,70px);transform:translateX(-50%);padding:13px 27px;border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(255,255,255,.24);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.08),inset 0 1px 0 rgba(255,255,255,.7);color:#171717;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:.2em}
 .glass-shop span{margin-left:12px;font-size:14px}
 .panel-index{position:absolute;right:clamp(22px,5vw,70px);bottom:clamp(28px,5vh,48px);font-size:9px;letter-spacing:.18em}
@@ -37,7 +47,17 @@ h1 em{font-family:"Playfair Display",Georgia,serif;font-weight:500}
 .dark-footer a{color:#f5f3ed;text-decoration:none}
 @media(max-width:700px){
  .panel{min-height:560px}
- .opening-image{width:86vw;height:68%}
+ .hero-nav{grid-template-columns:1fr auto;padding:18px 18px}
+ .hero-nav-left{gap:10px;flex-wrap:wrap;max-width:70%;row-gap:8px}
+ .hero-nav-left a{font-size:10px}
+ .hero-nav-right{gap:12px}
+ .hero-nav-right a{font-size:10px}
+ .hero-logo{grid-column:2;grid-row:1}
+ .hero-logo img{width:72px;height:34px}
+ .hero-wordmark{font-size:clamp(42px,12vw,82px)}
+ .opening-image{width:100vw;height:76%;margin-top:5vh}
+ .panel-hero .glass-shop{bottom:34px;font-size:13px;padding:12px 24px}
+
  .panel-ash#collection,.panel-black{padding:22px}
  .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;padding:18px 0}
  .product-grid img{max-height:100%}
