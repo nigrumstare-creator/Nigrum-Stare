@@ -3,35 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f4f0">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Nigrum Stare fashion.">
   <title>NIGRUM STARE — Fashion</title>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
-  <main class="homepage">
-    <header class="site-header">
-      <a class="wordmark" href="#" aria-label="Nigrum Stare home"><img src="mmm.png" alt="NIGRUM STARE"></a>
-      <p class="header-note">A STUDY IN STYLE</p>
-      <a class="header-link" href="#collection">DISCOVER THE COLLECTION <span aria-hidden="true">↗</span></a>
-    </header>
-    <section class="hero" aria-label="Nigrum Stare collection">
-      <div class="collection" id="collection">
-        <div class="marquee" data-marquee>
-          <div class="marquee-track" data-track>
-            <article class="product-card"><img src="assets/products/product-01.png" alt="Nigrum Stare collection look 1"></article>
-            <article class="product-card"><img src="assets/products/product-02.png" alt="Nigrum Stare collection look 2"></article>
-            <article class="product-card"><img src="assets/products/product-03.png" alt="Nigrum Stare collection look 3"></article>
-            <article class="product-card"><img src="assets/products/product-04.png" alt="Nigrum Stare collection look 4"></article>
-            <article class="product-card"><img src="assets/products/product-05.png" alt="Nigrum Stare collection look 5"></article>
-            <article class="product-card"><img src="assets/products/product-06.png" alt="Nigrum Stare collection look 6"></article>
-            <article class="product-card"><img src="assets/products/product-07.png" alt="Nigrum Stare collection look 7"></article>
-          </div>
+  <main class="page-stack">
+    <section class="panel panel-white" id="home" aria-label="Home">
+      <div class="panel-brand"><img src="mmm.png" alt="Nigrum Stare"></div>
+      <div class="opening-image"><img src="assets/products/product-01.png" alt="Nigrum Stare featured look"></div>
+      <a class="glass-shop" href="#collection">SHOP <span aria-hidden="true">↗</span></a>
+      <span class="panel-index">01 / 03</span>
+    </section>
+
+    <section class="panel panel-green" id="collection" aria-label="The collection">
+      <div class="section-heading">
+        <img src="mmm.png" alt="Nigrum Stare" class="small-brand">
+        <p>THE COLLECTION <span>02 / 03</span></p>
+      </div>
+      <div class="product-grid">
+        <figure><img src="assets/products/product-01.png" alt="Nigrum Stare product one"></figure>
+        <figure><img src="assets/products/product-02.png" alt="Nigrum Stare product two"></figure>
+        <figure><img src="assets/products/product-03.png" alt="Nigrum Stare product three"></figure>
+        <figure><img src="assets/products/product-04.png" alt="Nigrum Stare product four"></figure>
+      </div>
+      <a class="collection-link" href="#contact">CONTINUE <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="panel panel-black" id="contact" aria-label="Contact and information">
+      <div class="section-heading dark-heading">
+        <img src="mmm.png" alt="Nigrum Stare" class="small-brand">
+        <p>03 / 03</p>
+      </div>
+      <div class="contact-content">
+        <p class="kicker">NIGRUM STARE</p>
+        <h1>Made to be<br><em>remembered.</em></h1>
+        <p class="contact-intro">A considered approach to personal style. For orders, questions, styling enquiries and collaborations, connect with Nigrum Stare.</p>
+        <div class="info-grid">
+          <div><span>CONTACT</span><p>Customer enquiries<br>Orders & collaborations</p></div>
+          <div><span>INFORMATION</span><p>Shipping & delivery<br>Returns & exchanges</p></div>
+          <div><span>FOLLOW</span><p>Social updates<br>New collection releases</p></div>
         </div>
       </div>
+      <footer class="dark-footer"><span>© NIGRUM STARE</span><a href="#home">BACK TO TOP ↑</a></footer>
     </section>
-    <footer class="site-footer"><span>© NIGRUM STARE</span><span>MADE TO BE REMEMBERED</span></footer>
   </main>
 </body>
 </html>
