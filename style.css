@@ -67,21 +67,8 @@ h1 em{font-family:"Playfair Display",Georgia,serif;font-weight:500}
  h1{font-size:clamp(46px,13vw,72px)}
 }
 
-/* Mobile hero refinement */
-.opening-image{isolation:isolate}
-.opening-image::before,
-.opening-image::after{
-  content:"";
-  position:absolute;
-  z-index:3;
-  top:39%;
-  height:13%;
-  background:#050505;
-  pointer-events:none;
-}
-.opening-image::before{left:0;width:27%}
-.opening-image::after{right:0;width:25%}
 
+/* Mobile hero refinement */
 @media(max-width:700px){
   .panel-hero{min-height:680px}
   .hero-nav{
@@ -103,15 +90,7 @@ h1 em{font-family:"Playfair Display",Georgia,serif;font-weight:500}
     width:100vw;
     height:72%;
     margin-top:2vh;
-  }
-  .opening-image::before,
-  .opening-image::after{
-    top:45%;
-    height:5%;
-  }
-  .opening-image::before{left:0;width:25%}
-  .opening-image::after{right:0;width:22%}
-  .panel-hero .glass-shop{
+  }.panel-hero .glass-shop{
     bottom:38px;
     padding:13px 32px;
     font-size:13px;
