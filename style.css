@@ -448,3 +448,19 @@ html body main.page-stack > section#feature.panel-feature::after{
     object-position:center center !important;
   }
 }
+
+
+/* Homepage 3: fill the entire panel edge-to-edge */
+html body main.page-stack > section#feature.panel-feature > .feature-image-slot > img{
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+  object-position:center center !important;
+  background:transparent !important;
+}
+@media(max-width:700px){
+  html body main.page-stack > section#feature.panel-feature > .feature-image-slot > img{
+    object-fit:cover !important;
+    object-position:center center !important;
+  }
+}
