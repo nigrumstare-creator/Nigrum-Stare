@@ -1,0 +1,58 @@
+name: Optimize website images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/optimize-site-images.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Convert large site images to WebP
+        run: |
+          npm init -y
+          npm install sharp
+          node <<'NODE'
+          const sharp = require('sharp');
+          const fs = require('fs');
+          const jobs = [
+            ['111.png', '111.webp', 82],
+            ['2222.jpg', '2222.webp', 84],
+            ['mmm.png', 'mmm.webp', 90]
+          ];
+          (async () => {
+            for (const [input, output, quality] of jobs) {
+              if (fs.existsSync(input)) {
+                await sharp(input).rotate().webp({ quality, effort: 6 }).toFile(output);
+                const before = fs.statSync(input).size;
+                const after = fs.statSync(output).size;
+                console.log(input + ': ' + before + ' -> ' + after + ' bytes');
+              }
+            }
+            const htmlPath = 'index.html';
+            let html = fs.readFileSync(htmlPath, 'utf8');
+            html = html.replaceAll('src="111.png"', 'src="111.webp"');
+            html = html.replaceAll('src="2222.jpg"', 'src="2222.webp"');
+            html = html.replaceAll('src="mmm.png"', 'src="mmm.webp"');
+            fs.writeFileSync(htmlPath, html);
+          })().catch(err => { console.error(err); process.exit(1); });
+          NODE
+      - name: Commit optimized images and updated references
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html 111.webp 2222.webp mmm.webp
+          git commit -m "Optimize website images to WebP" || exit 0
+          git push
