@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/optimize-site-images.yml'
+      - '2222.jpg'
   workflow_dispatch:
 
 permissions:
