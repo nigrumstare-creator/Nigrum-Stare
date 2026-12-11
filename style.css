@@ -487,3 +487,26 @@ html body main.page-stack > section#feature.panel-feature > .feature-copy > .fea
     font-size:14px !important;
   }
 }
+
+
+/* Restore NEW COLLECTIONS heading size; keep the smaller SHOP NOW button */
+html body main.page-stack > section#feature.panel-feature > .feature-copy > h2{
+  font-size:clamp(26px,3.2vw,48px) !important;
+  margin-bottom:18px !important;
+}
+html body main.page-stack > section#feature.panel-feature > .feature-copy > .feature-shop{
+  min-width:150px !important;
+  padding:9px 24px !important;
+  font-size:16px !important;
+}
+@media(max-width:700px){
+  html body main.page-stack > section#feature.panel-feature > .feature-copy > h2{
+    font-size:clamp(24px,6vw,34px) !important;
+    margin-bottom:14px !important;
+  }
+  html body main.page-stack > section#feature.panel-feature > .feature-copy > .feature-shop{
+    min-width:132px !important;
+    padding:8px 20px !important;
+    font-size:14px !important;
+  }
+}
