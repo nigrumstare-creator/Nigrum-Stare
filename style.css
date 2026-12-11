@@ -423,3 +423,28 @@ html body main.page-stack > section#feature.panel-feature > .feature-copy > .fea
     padding:11px 27px !important;
   }
 }
+
+
+/* Homepage 3: show the complete replacement artwork without cropping */
+html body main.page-stack > section#feature.panel-feature > .feature-image-slot > img{
+  object-fit:contain !important;
+  object-position:center center !important;
+  background:#f5f5f4 !important;
+}
+/* Soften the dark overlay so the clothing designs remain clear */
+html body main.page-stack > section#feature.panel-feature::after{
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0,0,0,.14) 0%,
+      rgba(0,0,0,.04) 35%,
+      rgba(0,0,0,.03) 65%,
+      rgba(0,0,0,.12) 100%
+    ) !important;
+}
+@media(max-width:700px){
+  html body main.page-stack > section#feature.panel-feature > .feature-image-slot > img{
+    object-fit:contain !important;
+    object-position:center center !important;
+  }
+}
