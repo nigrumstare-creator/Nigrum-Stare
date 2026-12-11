@@ -347,3 +347,10 @@ html body main.page-stack > section#feature.panel-feature > .feature-copy > .fea
     width:92% !important;
   }
 }
+
+
+/* The uploaded 2222.jpg already contains the NIGRUM artwork.
+   Hide the extra HTML watermark to prevent the doubled lettering. */
+html body main.page-stack > section#feature.panel-feature > .feature-watermark{
+  display:none !important;
+}
