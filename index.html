@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#bdbdbd">
   <meta name="description" content="Nigrum Stare fashion.">
   <title>NIGRUM STARE — Fashion</title>
-  <link rel="stylesheet" href="style.css?v=collection-colour-switch-1">
+  <link rel="stylesheet" href="style.css?v=collection-sliding-carousel-2">
 </head>
 <body>
   <main class="page-stack">
@@ -32,8 +32,10 @@
       <div class="section-heading">
         <p>THE COLLECTION <span>02 / 04</span></p>
       </div>
-      <div class="collection-product">
-        <img id="collection-product-image" src="101.png" alt="Nigrum Stare clothing in black" fetchpriority="high">
+      <div class="collection-product collection-carousel" aria-label="Clothing colours carousel">
+        <div class="collection-slide is-previous" data-slide="2" aria-hidden="true"><img src="103.png" alt=""></div>
+        <div class="collection-slide is-current" data-slide="0"><img src="101.png" alt="Nigrum Stare clothing in black" fetchpriority="high"></div>
+        <div class="collection-slide is-next" data-slide="1" aria-hidden="true"><img src="102.png" alt=""></div>
       </div>
       <div class="collection-colours" role="group" aria-label="Choose clothing colour">
         <button class="colour-swatch is-active" type="button" data-image="101.png" data-colour="Black" aria-label="Black" aria-pressed="true"></button>
@@ -75,6 +77,6 @@
     <a href="#feature" aria-label="Go to new collections" title="New collections"></a>
     <a href="#contact" aria-label="Go to contact" title="Contact"></a>
   </nav>
-  <script src="script.js?v=collection-colour-switch-1" defer></script>
+  <script src="script.js?v=collection-sliding-carousel-2" defer></script>
 </body>
 </html>
