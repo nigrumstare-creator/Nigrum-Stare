@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#bdbdbd">
   <meta name="description" content="Nigrum Stare fashion.">
   <title>NIGRUM STARE — Fashion</title>
-  <link rel="stylesheet" href="style.css?v=homepage-bg-2">
+  <link rel="stylesheet" href="style.css?v=collection-colour-switch-1">
 </head>
 <body>
   <main class="page-stack">
@@ -32,13 +32,14 @@
       <div class="section-heading">
         <p>THE COLLECTION <span>02 / 04</span></p>
       </div>
-      <div class="product-grid">
-        <figure><img src="assets/products/product-01.png" alt="Nigrum Stare product one"></figure>
-        <figure><img src="assets/products/product-02.png" alt="Nigrum Stare product two"></figure>
-        <figure><img src="assets/products/product-03.png" alt="Nigrum Stare product three"></figure>
-        <figure><img src="assets/products/product-04.png" alt="Nigrum Stare product four"></figure>
+      <div class="collection-product">
+        <img id="collection-product-image" src="101.png" alt="Nigrum Stare clothing in black" fetchpriority="high">
       </div>
-      <a class="collection-link" href="#contact">CONTINUE <span aria-hidden="true">↓</span></a>
+      <div class="collection-colours" role="group" aria-label="Choose clothing colour">
+        <button class="colour-swatch is-active" type="button" data-image="101.png" data-colour="Black" aria-label="Black" aria-pressed="true"></button>
+        <button class="colour-swatch" type="button" data-image="102.png" data-colour="Deep green" aria-label="Deep green" aria-pressed="false"></button>
+        <button class="colour-swatch" type="button" data-image="103.png" data-colour="White" aria-label="White" aria-pressed="false"></button>
+      </div>
     </section>
 
 
@@ -74,5 +75,6 @@
     <a href="#feature" aria-label="Go to new collections" title="New collections"></a>
     <a href="#contact" aria-label="Go to contact" title="Contact"></a>
   </nav>
+  <script src="script.js?v=collection-colour-switch-1" defer></script>
 </body>
 </html>
