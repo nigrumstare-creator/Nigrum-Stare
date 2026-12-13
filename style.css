@@ -675,3 +675,71 @@ html body main.page-stack > section#collection.panel-ash{
   #collection .collection-colours{gap:20px;padding:8px 0 18px}
   #collection .colour-swatch{width:34px;height:34px;min-width:34px}
 }
+
+
+/* Collection carousel: active garment centred, adjacent colours faded */
+html body #collection .collection-product.collection-carousel{
+  position:relative;
+  display:block;
+  flex:1;
+  min-height:0;
+  width:100%;
+  overflow:hidden;
+  perspective:1000px;
+  padding:0;
+}
+#collection .collection-slide{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:min(66%,760px);
+  height:88%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transform:translate(-50%,-50%) scale(.76);
+  opacity:0;
+  pointer-events:none;
+  transition:transform .65s cubic-bezier(.22,.75,.25,1),opacity .65s ease;
+  will-change:transform,opacity;
+}
+#collection .collection-slide img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-height:68vh;
+  object-fit:contain;
+  filter:drop-shadow(0 18px 24px rgba(0,0,0,.12));
+}
+#collection .collection-slide.is-current{
+  transform:translate(-50%,-50%) scale(1);
+  opacity:1;
+  z-index:3;
+  pointer-events:auto;
+}
+#collection .collection-slide.is-previous{
+  transform:translate(calc(-50% - 34%),-50%) scale(.76);
+  opacity:.48;
+  z-index:2;
+}
+#collection .collection-slide.is-next{
+  transform:translate(calc(-50% + 34%),-50%) scale(.76);
+  opacity:.48;
+  z-index:2;
+}
+#collection .collection-slide.is-hidden{
+  opacity:0;
+  z-index:0;
+}
+#collection .collection-colours{position:relative;z-index:5}
+#collection .colour-swatch{cursor:pointer}
+@media(max-width:700px){
+  #collection .collection-slide{width:82%;height:82%}
+  #collection .collection-slide img{max-height:62vh}
+  #collection .collection-slide.is-previous{
+    transform:translate(calc(-50% - 38%),-50%) scale(.72);
+  }
+  #collection .collection-slide.is-next{
+    transform:translate(calc(-50% + 38%),-50%) scale(.72);
+  }
+}
