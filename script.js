@@ -28,3 +28,29 @@ if(toggle){
     toggle.setAttribute("aria-pressed",String(paused));
   });
 }
+
+/* Homepage collection colour selector */
+const collectionImage=document.querySelector("#collection-product-image");
+const colourSwatches=[...document.querySelectorAll("#collection .colour-swatch")];
+if(collectionImage&&colourSwatches.length){
+  colourSwatches.forEach(swatch=>{
+    swatch.addEventListener("click",()=>{
+      const nextImage=swatch.dataset.image;
+      if(!nextImage)return;
+      colourSwatches.forEach(item=>{
+        const active=item===swatch;
+        item.classList.toggle("is-active",active);
+        item.setAttribute("aria-pressed",String(active));
+      });
+      collectionImage.classList.add("is-changing");
+      const preload=new Image();
+      preload.onload=()=>{
+        collectionImage.src=nextImage;
+        collectionImage.alt="Nigrum Stare clothing in "+swatch.dataset.colour.toLowerCase();
+        collectionImage.classList.remove("is-changing");
+      };
+      preload.onerror=()=>collectionImage.classList.remove("is-changing");
+      preload.src=nextImage;
+    });
+  });
+}
