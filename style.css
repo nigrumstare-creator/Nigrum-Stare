@@ -599,3 +599,13 @@ a:focus-visible{
     animation-iteration-count:1 !important;
   }
 }
+
+
+/* Homepage second panel: uploaded background artwork */
+html body main.page-stack > section#collection.panel-ash{
+  background-color:#bdbdbd !important;
+  background-image:url("background%203.jpg") !important;
+  background-position:center center !important;
+  background-size:cover !important;
+  background-repeat:no-repeat !important;
+}
